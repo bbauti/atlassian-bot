@@ -1,0 +1,19 @@
+# Bun
+node_modules/
+dist/
+*.log
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Generated reports (optional - comment out if you want to commit reports)
+# docs/
